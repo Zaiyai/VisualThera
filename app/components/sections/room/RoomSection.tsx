@@ -1,16 +1,16 @@
-import Room from '@/app/components/sections/room/Room'
+import Room from './Room'
+import RoomButton from './RoomButton';
 
 export default function RoomSection() {
   return (
     <>
       <Room />
       <div>
-        <button 
-          style={{
-            border: '1px solid white'
-          }}>
-            Hello
-        </button>
+        <RoomButton name="Lounge"/>
+        <RoomButton name="Music Room"/>
+        <RoomButton name="Art Room"/>
+        <RoomButton name="Story Room"/>
+        <RoomButton name="Bedroom"/>
       </div>
     </>
   );
