@@ -9,8 +9,8 @@ export default function RoomSection() {
         <RoomButton name="Lounge"/>
         <RoomButton name="Music Room"/>
         <RoomButton name="Art Room"/>
-        <RoomButton name="Story Room"/>
-        <RoomButton name="Bedroom"/>
+        <RoomButton name="Bed Room"/>
+        <RoomButton name="Maintenance"/>
       </div>
     </>
   );
