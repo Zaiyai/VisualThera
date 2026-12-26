@@ -1,20 +1,17 @@
 export const experiences = [
   {
-    company: "SIC App, University of Makati",
-    location: "Makati City, Philippines",
-    position: "Lead Developer",
-    date: "Sep 2026 – present",
+    company: "CvSU Jr. IECEP",
+    location: "Indang, Cavite, Philippines",
+    position: "Creative Director",
+    date: "A.Y. 2026-2027",
     responsibilities: [
-      "Handled 100–200 event registrations in a single day by building a Postgres-backed ticket email queue.",
+      "Made pubmats promoting partners based on agreed terms.",
       "Automated pull request checks and separated production, staging and development environments.",
       "Cut check-in wait from 5–10 minutes to about 5 seconds per student."
     ],
     technologies: [
-      "Next.js",
-      "Prisma",
-      "Neon Postgres",
-      "GitHub Actions",
-      "Vercel"
+      "Canva",
+      "Facebook"
     ],
     source: "#"
   },
